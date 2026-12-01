@@ -1,0 +1,5 @@
+{
+  "name": "agentes-tracker",
+  "owner": { "name": "Rael20251" },
+  "plugins": [{ "name": "agentes-tracker", "source": "./" }]
+}

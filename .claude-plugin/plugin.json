@@ -1,0 +1,9 @@
+{
+  "name": "agentes-tracker",
+  "version": "0.1.0",
+  "description": "Painel que rastreia o orquestrador e todos os agentes e subagentes: função, tokens, janela de contexto, custo e gráficos",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Rael20251"
+  }
+}
